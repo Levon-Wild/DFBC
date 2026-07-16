@@ -1,0 +1,18 @@
+# Core scientific stack
+numpy
+scipy
+scikit-learn>=0.24        # MinMaxScaler(clip=True) requires >=0.24
+pandas
+matplotlib
+
+# Anomaly detection baselines & data
+pyod                      # unsupervised baselines (LOF/kNN/IForest/HBOS/ECOD/COPOD)
+adbench                   # ADBench datasets + DeepSAD implementation
+openml                    # OpenML dataset fetching
+
+# Deep semi-supervised baselines
+torch                     # DeepSAD / DevNet / PReNet / RoSAS / AnoOnly / NNG-Mix
+
+# Utilities
+pyyaml                    # RoSAS config parsing
+rich                      # scheduler progress dashboard (optional)

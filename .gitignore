@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Experiment outputs / run artifacts
+results/
+logs/
+analysis_out/
+*.npz
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

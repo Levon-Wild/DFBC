@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dfbc"
+version = "0.1.0"
+description = "DFBC: Distribution-Free Boundary Calibration for Semi-supervised Local Outlier Detection — 实验框架"
+requires-python = ">=3.9"
+# 只声明轻量依赖；torch/adbench/pyod 等重型依赖由 conda env 单独管理，
+# 不在这里解析（避免 pip 解析时动到 env 里已装好的 torch）。
+dependencies = []
+
+[tool.setuptools.packages.find]
+# 把 dfbc 及其子包都纳入；_external 里的第三方 baseline 源码也一起打包
+include = ["dfbc*"]
+
+[tool.setuptools.package-data]
+# RoSAS 的 configs.yaml 等非 .py 资源也要包含
+dfbc = ["methods/_external/**/*.yaml", "methods/_external/**/*.yml"]
